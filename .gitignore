@@ -1,0 +1,21 @@
+# Local secrets and configuration
+/.env
+/.env.*
+!/.env.example
+
+# Python environments and generated files
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+
+# Per-run audit records and temporary writes
+/audit/*.json
+/audit/tmp*
+
+# Local editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
